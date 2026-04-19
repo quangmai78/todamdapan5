@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  
+  --color-primary-cyan: #008B8B;
+  --color-dark-cyan: #005f5f;
+  --color-light-cyan: #e0f2f1;
+  --color-accent-red: #cc0000;
+  --color-dark-red: #8B0000;
+  --color-bg-gray: #f4f7f6;
+  --color-border-color: #bbccdd;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-gray text-[#333] font-sans;
+  }
+}
+
+.times-new-roman {
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.a4-preview {
+  background: white;
+  border: 1px solid #ccc;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 1.5cm;
+  font-family: 'Times New Roman', serif;
+  font-size: 13pt;
+  line-height: 1.0cm;
+  color: #000;
+}
